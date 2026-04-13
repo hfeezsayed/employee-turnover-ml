@@ -28,9 +28,9 @@ employee_turnover/
 │
 ├── notebooks/
 │   ├── eda.ipynb
-│   ├── 03_clustering.ipynb
-│   ├── 04_model_preprocessing.ipynb
-│   ├── 05_model_training.ipynb
+│   ├── clustering.ipynb
+│   ├── model_preprocessing.ipynb
+│   ├── model_training.ipynb
 │
 ├── requirements.txt
 └── README.md
@@ -161,7 +161,6 @@ pip install -r requirements.txt
 
 ## 👨‍💻 Author
 
-Your Name
 Hafeez Ali
 
 ---
